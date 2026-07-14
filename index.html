@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>هدية بداية الحب ❤️</title>
+    <style>
+        /* ==========================================================
+                   RESET & BASE
+                ========================================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cairo:wght@300;400;700&display=swap');
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0d0a0a;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* ==========================================================
+                   خلفية سحرية متحركة (ألوان الغروب والورد)
+                ========================================================== */
+        .bg-magic {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at 30% 20%, #1a0a0f 0%, #0d0508 40%, #0a0305 100%);
+            z-index: 0;
+        }
+
+        .bg-magic::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            left: -20%;
+            width: 140%;
+            height: 140%;
+            background: radial-gradient(circle at 60% 40%, rgba(255, 80, 120, 0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 20% 70%, rgba(255, 150, 200, 0.05) 0%, transparent 40%);
+            animation: aurora 10s ease-in-out infinite alternate;
+        }
+
+        @keyframes aurora {
+            0% {
+                transform: translate(0, 0) scale(1) rotate(0deg);
+                opacity: 0.6;
+            }
+            100% {
+                transform: translate(5%, 3%) scale(1.1) rotate(2deg);
+                opacity: 1;
+            }
+        }
+
+        /* ==========================================================
+                   نجيمات متلألئة (سحرية)
+                ========================================================== */
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .star {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: radial-gradient(circle, #fff5e6, #ffb6c1);
+            border-radius: 50%;
+            box-shadow: 0 0 20px rgba(255, 182, 193, 0.4), 0 0 60px rgba(255, 100, 150, 0.1);
+            animation: twinkle linear infinite;
+            opacity: 0;
+        }
+
+        @keyframes twinkle {
+            0% {
+                transform: translateY(100vh) scale(0) rotate(0deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.9;
+                transform: translateY(80vh) scale(0.8) rotate(180deg);
+            }
+            80% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(-10vh) scale(1.2) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* ==========================================================
+                   البطاقة الرومانسية الرئيسية
+                ========================================================== */
+        .card {
+            position: relative;
+            z-index: 10;
+            background: linear-gradient(160deg, rgba(20, 10, 12, 0.92), rgba(10, 5, 7, 0.96));
+            backdrop-filter: blur(25px);
+            padding: 45px 40px 40px;
+            border-radius: 60px 60px 60px 60px;
+            max-width: 520px;
+            width: 92%;
+            text-align: center;
+            border: 1px solid rgba(255, 150, 180, 0.15);
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8),
+                        0 0 0 1px rgba(255, 150, 180, 0.05) inset,
+                        0 0 80px rgba(255, 80, 120, 0.04);
+            animation: cardFloat 6s ease-in-out infinite;
+        }
+
+        @keyframes cardFloat {
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+
+        /* ==========================================================
+                   الزخرفة العلوية (ورد)
+                ========================================================== */
+        .rose-deco {
+            font-size: 2rem;
+            letter-spacing: 12px;
+            color: rgba(255, 150, 180, 0.3);
+            margin-bottom: 0px;
+            font-weight: 300;
+        }
+
+        /* ==========================================================
+                   العنوان الرئيسي
+                ========================================================== */
+        .main-title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.6rem;
+            background: linear-gradient(135deg, #ffb6c1, #ff6b8a, #ff3d6b, #ff6b8a);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: roseShine 5s ease-in-out infinite alternate;
+            margin: 5px 0 0px;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+
+        @keyframes roseShine {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .sub-romantic {
+            color: rgba(255, 182, 193, 0.4);
+            font-size: 0.85rem;
+            font-weight: 300;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 150, 180, 0.06);
+            padding-bottom: 15px;
+        }
+
+        .sub-romantic span {
+            color: #ff6b8a;
+            font-weight: 400;
+        }
+
+        /* ==========================================================
+                   عداد الأيام (أنيق جداً)
+                ========================================================== */
+        .counter-rose {
+            background: rgba(255, 150, 180, 0.03);
+            border: 1px solid rgba(255, 150, 180, 0.06);
+            border-radius: 40px;
+            padding: 18px 15px;
+            margin: 15px 0 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .counter-rose::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(255, 107, 138, 0.03), transparent 70%);
+            animation: rosePulse 4s ease-in-out infinite;
+        }
+
+        @keyframes rosePulse {
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.3;
+            }
+            50% {
+                transform: scale(1.2);
+                opacity: 0.8;
+            }
+        }
+
+        .counter-rose .number {
+            font-size: 4.2rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ffb6c1, #ff6b8a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: block;
+            line-height: 1;
+            position: relative;
+            z-index: 1;
+            font-family: 'Times New Roman', serif;
+        }
+
+        .counter-rose .label {
+            color: rgba(255, 182, 193, 0.35);
+            font-size: 0.8rem;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ==========================================================
+                   رسالة الحب (تكتب نفسها)
+                ========================================================== */
+        .love-words {
+            min-height: 90px;
+            margin: 12px 0 18px;
+            padding: 5px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .love-words p {
+            color: rgba(255, 235, 240, 0.8);
+            font-size: 1.3rem;
+            font-weight: 300;
+            line-height: 1.9;
+            letter-spacing: 0.5px;
+        }
+
+        .love-words .rose-highlight {
+            color: #ff6b8a;
+            font-weight: 400;
+        }
+
+        /* ==========================================================
+                   الزر الرومانسي
+                ========================================================== */
+        .btn-romantic {
+            background: transparent;
+            border: 1.5px solid rgba(255, 107, 138, 0.25);
+            color: #ff8aa8;
+            padding: 15px 40px;
+            border-radius: 60px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.6s ease;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden;
+            font-family: 'Cairo', sans-serif;
+            margin-top: 0px;
+            width: 100%;
+        }
+
+        .btn-romantic::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 107, 138, 0.08), transparent);
+            transition: left 0.8s ease;
+        }
+
+        .btn-romantic:hover::before {
+            left: 100%;
+        }
+
+        .btn-romantic:hover {
+            background: rgba(255, 107, 138, 0.06);
+            border-color: rgba(255, 107, 138, 0.5);
+            box-shadow: 0 0 50px rgba(255, 107, 138, 0.08), inset 0 0 50px rgba(255, 107, 138, 0.02);
+            transform: translateY(-2px);
+            color: #ffb6c1;
+        }
+
+        .btn-romantic:active {
+            transform: scale(0.96);
+        }
+
+        /* ==========================================================
+                   صندوق المفاجأة (سحري)
+                ========================================================== */
+        .surprise-magic {
+            margin-top: 22px;
+            padding: 25px 20px;
+            background: rgba(255, 107, 138, 0.03);
+            border: 1px solid rgba(255, 107, 138, 0.08);
+            border-radius: 40px;
+            display: none;
+            animation: magicReveal 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.1);
+        }
+
+        .surprise-magic.show {
+            display: block;
+        }
+
+        @keyframes magicReveal {
+            0% {
+                opacity: 0;
+                transform: scale(0.7) rotate(-5deg) translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) rotate(0deg) translateY(0);
+            }
+        }
+
+        .surprise-magic .big-rose {
+            font-size: 4.5rem;
+            display: block;
+            margin-bottom: 8px;
+            animation: roseDance 2s ease-in-out infinite;
+        }
+
+        @keyframes roseDance {
+            0%,
+            100% {
+                transform: rotate(-5deg) scale(1);
+            }
+            50% {
+                transform: rotate(5deg) scale(1.1);
+            }
+        }
+
+        .surprise-magic .magic-msg {
+            color: #ffb6c1;
+            font-size: 1.8rem;
+            font-family: 'Great Vibes', cursive;
+            letter-spacing: 1px;
+        }
+
+        .surprise-magic .magic-sub {
+            color: rgba(255, 182, 193, 0.3);
+            font-size: 0.85rem;
+            margin-top: 8px;
+            letter-spacing: 5px;
+        }
+
+        /* ==========================================================
+                   أيقونات رومانسية (بدل الصور)
+                ========================================================== */
+        .icons-romantic {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .icons-romantic .icon-item {
+            width: 60px;
+            height: 60px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 150, 180, 0.06);
+            background: rgba(255, 150, 180, 0.02);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            transition: all 0.5s ease;
+            cursor: pointer;
+            color: rgba(255, 150, 180, 0.15);
+        }
+
+        .icons-romantic .icon-item:hover {
+            border-color: rgba(255, 107, 138, 0.2);
+            background: rgba(255, 107, 138, 0.04);
+            transform: scale(1.1) translateY(-3px);
+            color: #ff6b8a;
+            box-shadow: 0 0 30px rgba(255, 107, 138, 0.05);
+        }
+
+        /* ==========================================================
+                   تذييل
+                ========================================================== */
+        .footer-romantic {
+            margin-top: 22px;
+            color: rgba(255, 150, 180, 0.08);
+            font-size: 0.65rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+        /* ==========================================================
+                   توافق مع الجوال
+                ========================================================== */
+        @media (max-width: 480px) {
+            .card {
+                padding: 30px 18px 25px;
+                border-radius: 40px;
+            }
+            .main-title {
+                font-size: 2.6rem;
+            }
+            .counter-rose .number {
+                font-size: 3.2rem;
+            }
+            .love-words p {
+                font-size: 1.05rem;
+            }
+            .btn-romantic {
+                font-size: 0.8rem;
+                padding: 13px 20px;
+                letter-spacing: 3px;
+            }
+            .icons-romantic .icon-item {
+                width: 50px;
+                height: 50px;
+                font-size: 1.6rem;
+            }
+            .sub-romantic {
+                font-size: 0.7rem;
+                letter-spacing: 6px;
+            }
+            .surprise-magic .magic-msg {
+                font-size: 1.4rem;
+            }
+            .rose-deco {
+                font-size: 1.5rem;
+                letter-spacing: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ====== خلفية سحرية ====== -->
+    <div class="bg-magic"></div>
+
+    <!-- ====== نجوم متلألئة ====== -->
+    <div class="stars" id="starsContainer"></div>
+
+    <!-- ====== البطاقة الرومانسية ====== -->
+    <div class="card">
+
+        <!-- زخرفة ورد -->
+        <div class="rose-deco">🌹 ✦ 🌹</div>
+
+        <!-- العنوان -->
+        <h1 class="main-title">بداية حب</h1>
+        <p class="sub-romantic">من <span>مراد</span> • إلى <span>أسيل</span></p>
+
+        <!-- عداد الأيام -->
+        <div class="counter-rose">
+            <span class="number" id="daysCount">0</span>
+            <span class="label">يوم من بداية الجميل</span>
+        </div>
+
+        <!-- رسالة الحب -->
+        <div class="love-words">
+            <p id="loveMessage">🌸</p>
+        </div>
+
+        <!-- الزر السحري -->
+        <button class="btn-romantic" id="magicBtn">✦ إكتشفي السحر ✦</button>
+
+        <!-- صندوق المفاجأة -->
+        <div class="surprise-magic" id="magicBox">
+            <span class="big-rose">🌹</span>
+            <p class="magic-msg">أنتِ بداية كل شيء جميل</p>
+            <p class="magic-sub">— مراد</p>
+        </div>
+
+        <!-- أيقونات رومانسية -->
+        <div class="icons-romantic">
+            <div class="icon-item" title="حب">💕</div>
+            <div class="icon-item" title="شوق">🌙</div>
+            <div class="icon-item" title="أبدية">✨</div>
+            <div class="icon-item" title="قلب">❤️</div>
+        </div>
+
+        <!-- تذييل -->
+        <div class="footer-romantic">✦ كُتب بكود من قلب يهواكِ ✦</div>
+    </div>
+
+    <!-- ========================================================== -->
+    <script>
+        // ==========================================================
+        // 1. توليد النجوم المتلألئة
+        // ==========================================================
+        (function createStars() {
+            const container = document.getElementById('starsContainer');
+            for (let i = 0; i < 60; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                const size = Math.random() * 3 + 1.5;
+                star.style.width = size + 'px';
+                star.style.height = size + 'px';
+                star.style.animationDuration = (Math.random() * 14 + 10) + 's';
+                star.style.animationDelay = (Math.random() * 12) + 's';
+                star.style.boxShadow =
+                    `0 0 ${Math.random() * 30 + 10}px rgba(255,182,193,${Math.random() * 0.3 + 0.1})`;
+                container.appendChild(star);
+            }
+        })();
+
+        // ==========================================================
+        // 2. عداد الأيام (غيّر التاريخ هنا)
+        // ==========================================================
+        const startLove = new Date('2026-07-14'); // ⬅️ غيّره لتاريخ بدايتكما
+
+        function updateDays() {
+            const now = new Date();
+            const diff = Math.floor((now - startLove) / (1000 * 60 * 60 * 24));
+            document.getElementById('daysCount').textContent = diff >= 0 ? diff : 0;
+        }
+        updateDays();
+
+        // ==========================================================
+        // 3. رسالة حب تكتب نفسها (رومانسية جداً)
+        // ==========================================================
+        const romanticText = 'أسيل، أنتِ ♥ بداية حبي ♥ ونهاية بحثي';
+        let idx = 0;
+        const msgEl = document.getElementById('loveMessage');
+
+        function typeRomantic() {
+            if (idx < romanticText.length) {
+                const ch = romanticText.charAt(idx);
+                if (ch === '♥') {
+                    msgEl.innerHTML += ' <span class="rose-highlight">♥</span> ';
+                } else {
+                    msgEl.textContent += ch;
+                }
+                idx++;
+                setTimeout(typeRomantic, 90);
+            }
+        }
+
+        window.addEventListener('load', function() {
+            setTimeout(typeRomantic, 500);
+        });
+
+        // ==========================================================
+        // 4. زر المفاجأة السحري
+        // ==========================================================
+        const magicBtn = document.getElementById('magicBtn');
+        const magicBox = document.getElementById('magicBox');
+
+        magicBtn.addEventListener('click', function() {
+            magicBox.classList.toggle('show');
+
+            if (magicBox.classList.contains('show')) {
+                magicBtn.textContent = '✦ أخفي السحر ✦';
+                // إطلاق ورد متطاير
+                launchRoses();
+                // تغيير الأيقونة
+                document.querySelector('.surprise-magic .big-rose').textContent = '💖';
+                setTimeout(() => {
+                    document.querySelector('.surprise-magic .big-rose').textContent = '🌹';
+                }, 1200);
+            } else {
+                magicBtn.textContent = '✦ إكتشفي السحر ✦';
+            }
+        });
+
+        // ==========================================================
+        // 5. إطلاق ورد وقلوب متطايرة
+        // ==========================================================
+        function launchRoses() {
+            const emojis = ['🌹', '❤️', '💕', '✨', '🌸', '💖'];
+            for (let i = 0; i < 35; i++) {
+                const el = document.createElement('div');
+                el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                el.style.position = 'fixed';
+                el.style.fontSize = (Math.random() * 28 + 16) + 'px';
+                el.style.left = (Math.random() * 90 + 5) + 'vw';
+                el.style.top = '-50px';
+                el.style.pointerEvents = 'none';
+                el.style.zIndex = '9999';
+                el.style.opacity = '0';
+                el.style.transition = 'all 4s cubic-bezier(0.15, 0.8, 0.2, 1)';
+                el.style.filter = 'drop-shadow(0 0 20px rgba(255,107,138,0.3))';
+                el.style.transform = 'rotate(' + (Math.random() * 60 - 30) + 'deg)';
+                document.body.appendChild(el);
+
+                requestAnimationFrame(() => {
+                    el.style.opacity = '0.9';
+                    el.style.top = (Math.random() * 70 + 15) + 'vh';
+                    el.style.left = (parseFloat(el.style.left) + (Math.random() - 0.5) * 25) + 'vw';
+                    el.style.transform = 'rotate(' + (Math.random() * 360) + 'deg)';
+                });
+
+                setTimeout(() => {
+                    el.style.opacity = '0';
+                    setTimeout(() => el.remove(), 600);
+                }, 4000);
+            }
+        }
+
+        // ==========================================================
+        // 6. تأثير النقر المزدوج (وميض رومانسي)
+        // ==========================================================
+        document.addEventListener('dblclick', function() {
+            const card = document.querySelector('.card');
+            card.style.boxShadow = '0 0 80px rgba(255,107,138,0.15), 0 0 200px rgba(255,107,138,0.05)';
+            setTimeout(() => {
+                card.style.boxShadow = '';
+            }, 1000);
+        });
+
+        // ==========================================================
+        // 7. رسالة سرية في Console (لمسة مبرمج)
+        // ==========================================================
+        console.log('%c🌹 هذه الهدية من قلب مراد إلى أسيل 🌹', 'font-size:20px; color:#ff6b8a; font-weight:bold;');
+        console.log('%c💕 بداية حب تكتب بأجمل كود 💕', 'font-size:14px; color:#ffb6c1;');
+
+        // ==========================================================
+        // 8. تحديث العداد كل دقيقة
+        // ==========================================================
+        setInterval(updateDays, 60000);
+
+        // ==========================================================
+        // 9. تأثير إضافي: تغيير الأيقونات عند الضغط
+        // ==========================================================
+        document.querySelectorAll('.icon-item').forEach((el, index) => {
+            el.addEventListener('click', function() {
+                const emojis = ['💕', '🌹', '✨', '❤️', '🌸', '💖', '🌙', '⭐'];
+                this.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                this.style.transform = 'scale(1.3)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 300);
+            });
+        });
+    </script>
+
+</body>
+</html>
