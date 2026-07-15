@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>هدية بداية الحب ❤️</title>
+    <title>هدية خيالية لأسيل 💎</title>
     <style>
         /* ==========================================================
                    RESET & BASE
@@ -22,13 +22,13 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            background: #0d0a0a;
+            background: #0a0508;
             overflow: hidden;
             position: relative;
         }
 
         /* ==========================================================
-                   خلفية سحرية متحركة (ألوان الغروب والورد)
+                   خلفية متطورة
                 ========================================================== */
         .bg-magic {
             position: fixed;
@@ -36,37 +36,46 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: radial-gradient(ellipse at 30% 20%, #1a0a0f 0%, #0d0508 40%, #0a0305 100%);
             z-index: 0;
+            background: radial-gradient(ellipse at 20% 30%, #1a0a12 0%, #0d0508 50%, #050208 100%);
+            transition: background 3s ease;
         }
 
         .bg-magic::before {
             content: '';
             position: absolute;
-            top: -30%;
-            left: -20%;
-            width: 140%;
-            height: 140%;
-            background: radial-gradient(circle at 60% 40%, rgba(255, 80, 120, 0.08) 0%, transparent 50%),
-                        radial-gradient(circle at 20% 70%, rgba(255, 150, 200, 0.05) 0%, transparent 40%);
-            animation: aurora 10s ease-in-out infinite alternate;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(255, 215, 0, 0.04) 0%, transparent 30%),
+                radial-gradient(circle at 80% 70%, rgba(255, 50, 100, 0.05) 0%, transparent 35%),
+                radial-gradient(circle at 50% 50%, rgba(255, 200, 100, 0.02) 0%, transparent 40%);
+            animation: cosmicDrift 20s ease-in-out infinite alternate;
         }
 
-        @keyframes aurora {
-            0% {
-                transform: translate(0, 0) scale(1) rotate(0deg);
-                opacity: 0.6;
-            }
-            100% {
-                transform: translate(5%, 3%) scale(1.1) rotate(2deg);
-                opacity: 1;
-            }
+        .bg-magic::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffd700' fill-opacity='0.02'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        @keyframes cosmicDrift {
+            0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+            50% { transform: translate(2%, -3%) scale(1.1) rotate(2deg); }
+            100% { transform: translate(-2%, 2%) scale(0.95) rotate(-2deg); }
         }
 
         /* ==========================================================
-                   نجيمات متلألئة (سحرية)
+                   نظام الجسيمات
                 ========================================================== */
-        .stars {
+        .particles-system {
             position: fixed;
             top: 0;
             left: 0;
@@ -77,161 +86,219 @@
             overflow: hidden;
         }
 
-        .star {
+        .particle-x {
             position: absolute;
-            width: 3px;
-            height: 3px;
-            background: radial-gradient(circle, #fff5e6, #ffb6c1);
             border-radius: 50%;
-            box-shadow: 0 0 20px rgba(255, 182, 193, 0.4), 0 0 60px rgba(255, 100, 150, 0.1);
-            animation: twinkle linear infinite;
+            animation: floatParticleX linear infinite;
             opacity: 0;
         }
 
-        @keyframes twinkle {
+        .particle-x.gold {
+            background: radial-gradient(circle, #ffd700, #ff8c00);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .particle-x.rose {
+            background: radial-gradient(circle, #ff6b8a, #ff3d6b);
+            box-shadow: 0 0 20px rgba(255, 50, 100, 0.3);
+        }
+
+        @keyframes floatParticleX {
             0% {
                 transform: translateY(100vh) scale(0) rotate(0deg);
                 opacity: 0;
             }
-            20% {
+            10% {
                 opacity: 0.9;
-                transform: translateY(80vh) scale(0.8) rotate(180deg);
             }
-            80% {
+            90% {
                 opacity: 0.9;
             }
             100% {
-                transform: translateY(-10vh) scale(1.2) rotate(360deg);
+                transform: translateY(-10vh) scale(1.5) rotate(720deg);
                 opacity: 0;
             }
         }
 
         /* ==========================================================
-                   البطاقة الرومانسية الرئيسية
+                   البطاقة الرئيسية
                 ========================================================== */
         .card {
             position: relative;
             z-index: 10;
-            background: linear-gradient(160deg, rgba(20, 10, 12, 0.92), rgba(10, 5, 7, 0.96));
-            backdrop-filter: blur(25px);
+            background: linear-gradient(160deg, rgba(20, 10, 15, 0.95), rgba(10, 5, 8, 0.98));
+            backdrop-filter: blur(40px);
             padding: 45px 40px 40px;
-            border-radius: 60px 60px 60px 60px;
-            max-width: 520px;
-            width: 92%;
+            border-radius: 80px 80px 80px 80px;
+            max-width: 620px;
+            width: 94%;
             text-align: center;
-            border: 1px solid rgba(255, 150, 180, 0.15);
-            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8),
-                        0 0 0 1px rgba(255, 150, 180, 0.05) inset,
-                        0 0 80px rgba(255, 80, 120, 0.04);
-            animation: cardFloat 6s ease-in-out infinite;
+            border: 2px solid rgba(255, 215, 0, 0.08);
+            box-shadow: 
+                0 60px 150px rgba(0, 0, 0, 0.9),
+                0 0 0 1px rgba(255, 215, 0, 0.05) inset,
+                0 0 80px rgba(255, 215, 0, 0.02);
+            animation: cardFloat 8s ease-in-out infinite;
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            max-height: 95vh;
+            overflow-y: auto;
+        }
+
+        .card::-webkit-scrollbar {
+            width: 3px;
+        }
+
+        .card::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .card::-webkit-scrollbar-thumb {
+            background: rgba(255, 215, 0, 0.2);
+            border-radius: 10px;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            border-radius: 82px;
+            background: linear-gradient(45deg, 
+                rgba(255, 215, 0, 0.1), 
+                rgba(255, 100, 150, 0.05), 
+                rgba(255, 215, 0, 0.1));
+            z-index: -1;
+            animation: borderGlow 4s ease-in-out infinite;
+        }
+
+        @keyframes borderGlow {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.8; }
+        }
+
+        .card:hover {
+            box-shadow: 
+                0 80px 200px rgba(0, 0, 0, 0.95),
+                0 0 0 2px rgba(255, 215, 0, 0.1) inset,
+                0 0 150px rgba(255, 215, 0, 0.03);
+            transform: translateY(-5px) scale(1.01);
         }
 
         @keyframes cardFloat {
-            0%,
-            100% {
-                transform: translateY(0px);
-            }
-            50% {
-                transform: translateY(-6px);
-            }
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            33% { transform: translateY(-10px) rotate(0.5deg); }
+            66% { transform: translateY(-5px) rotate(-0.3deg); }
         }
 
         /* ==========================================================
-                   الزخرفة العلوية (ورد)
+                   زخرفة علوية
                 ========================================================== */
-        .rose-deco {
+        .luxury-deco {
             font-size: 2rem;
-            letter-spacing: 12px;
-            color: rgba(255, 150, 180, 0.3);
-            margin-bottom: 0px;
-            font-weight: 300;
+            letter-spacing: 18px;
+            color: rgba(255, 215, 0, 0.15);
+            margin-bottom: 5px;
+            font-weight: 100;
+            animation: sparkleDeco 4s ease-in-out infinite;
+            text-shadow: 0 0 40px rgba(255, 215, 0, 0.05);
+        }
+
+        @keyframes sparkleDeco {
+            0%, 100% { opacity: 0.2; letter-spacing: 18px; transform: scale(1); }
+            50% { opacity: 0.9; letter-spacing: 25px; transform: scale(1.05); }
         }
 
         /* ==========================================================
-                   العنوان الرئيسي
+                   العنوان
                 ========================================================== */
         .main-title {
             font-family: 'Great Vibes', cursive;
-            font-size: 3.6rem;
-            background: linear-gradient(135deg, #ffb6c1, #ff6b8a, #ff3d6b, #ff6b8a);
+            font-size: 4rem;
+            background: linear-gradient(135deg, #ffd700, #ff6b8a, #ffd700, #ff3d6b, #ffd700);
             background-size: 300% 300%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            animation: roseShine 5s ease-in-out infinite alternate;
-            margin: 5px 0 0px;
-            letter-spacing: 1px;
-            line-height: 1.2;
+            animation: titleShine 5s ease-in-out infinite alternate;
+            margin: 5px 0 5px;
+            letter-spacing: 2px;
+            line-height: 1.1;
+            filter: drop-shadow(0 0 40px rgba(255, 215, 0, 0.1));
+            transform: perspective(800px) rotateX(2deg);
         }
 
-        @keyframes roseShine {
-            0% {
-                background-position: 0% 50%;
-            }
-            50% {
-                background-position: 100% 50%;
-            }
-            100% {
-                background-position: 0% 50%;
-            }
+        @keyframes titleShine {
+            0% { background-position: 0% 50%; transform: perspective(800px) rotateX(2deg); }
+            50% { background-position: 100% 50%; transform: perspective(800px) rotateX(-2deg) scale(1.02); }
+            100% { background-position: 0% 50%; transform: perspective(800px) rotateX(2deg); }
         }
 
         .sub-romantic {
-            color: rgba(255, 182, 193, 0.4);
-            font-size: 0.85rem;
-            font-weight: 300;
-            letter-spacing: 10px;
+            color: rgba(255, 215, 0, 0.2);
+            font-size: 0.8rem;
+            font-weight: 200;
+            letter-spacing: 12px;
             text-transform: uppercase;
-            margin-bottom: 20px;
-            border-bottom: 1px solid rgba(255, 150, 180, 0.06);
+            margin-bottom: 18px;
+            border-bottom: 1px solid rgba(255, 215, 0, 0.04);
             padding-bottom: 15px;
+            animation: subFade 5s ease-in-out infinite;
+        }
+
+        @keyframes subFade {
+            0%, 100% { opacity: 0.2; letter-spacing: 12px; }
+            50% { opacity: 0.9; letter-spacing: 16px; }
         }
 
         .sub-romantic span {
-            color: #ff6b8a;
+            color: #ffd700;
             font-weight: 400;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.1);
         }
 
         /* ==========================================================
-                   عداد الأيام (أنيق جداً)
+                   عداد الأيام
                 ========================================================== */
-        .counter-rose {
-            background: rgba(255, 150, 180, 0.03);
-            border: 1px solid rgba(255, 150, 180, 0.06);
-            border-radius: 40px;
-            padding: 18px 15px;
-            margin: 15px 0 20px;
+        .counter-luxury {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.03), rgba(255, 50, 100, 0.02));
+            border: 1px solid rgba(255, 215, 0, 0.06);
+            border-radius: 60px;
+            padding: 20px 15px;
+            margin: 10px 0 18px;
             position: relative;
             overflow: hidden;
+            transition: all 0.6s ease;
+            backdrop-filter: blur(10px);
         }
 
-        .counter-rose::after {
+        .counter-luxury:hover {
+            border-color: rgba(255, 215, 0, 0.15);
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.05), rgba(255, 50, 100, 0.03));
+        }
+
+        .counter-luxury::after {
             content: '';
             position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle at center, rgba(255, 107, 138, 0.03), transparent 70%);
-            animation: rosePulse 4s ease-in-out infinite;
+            top: -80%;
+            left: -80%;
+            width: 260%;
+            height: 260%;
+            background: radial-gradient(circle at center, rgba(255, 215, 0, 0.04), transparent 60%);
+            animation: pulseGlowX 6s ease-in-out infinite;
         }
 
-        @keyframes rosePulse {
-            0%,
-            100% {
-                transform: scale(1);
-                opacity: 0.3;
-            }
-            50% {
-                transform: scale(1.2);
-                opacity: 0.8;
-            }
+        @keyframes pulseGlowX {
+            0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.2; }
+            50% { transform: scale(1.3) rotate(8deg); opacity: 0.8; }
         }
 
-        .counter-rose .number {
-            font-size: 4.2rem;
+        .counter-luxury .number {
+            font-size: 5rem;
             font-weight: 800;
-            background: linear-gradient(135deg, #ffb6c1, #ff6b8a);
+            background: linear-gradient(135deg, #ffd700, #ff6b8a, #ffd700);
+            background-size: 200% 200%;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
@@ -240,193 +307,440 @@
             position: relative;
             z-index: 1;
             font-family: 'Times New Roman', serif;
+            animation: numberGlow 3s ease-in-out infinite;
         }
 
-        .counter-rose .label {
-            color: rgba(255, 182, 193, 0.35);
-            font-size: 0.8rem;
-            letter-spacing: 6px;
+        @keyframes numberGlow {
+            0%, 100% { filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.1)); }
+            50% { filter: drop-shadow(0 0 50px rgba(255, 215, 0, 0.2)); }
+        }
+
+        .counter-luxury .label {
+            color: rgba(255, 215, 0, 0.15);
+            font-size: 0.75rem;
+            letter-spacing: 8px;
             text-transform: uppercase;
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+
+        /* ==========================================================
+                   رسائل الحب
+                ========================================================== */
+        .love-messages-container {
+            min-height: 110px;
+            margin: 10px 0 15px;
+            padding: 5px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .love-message-card {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.02), rgba(255, 50, 100, 0.02));
+            border: 1px solid rgba(255, 215, 0, 0.05);
+            border-radius: 50px;
+            padding: 20px 22px;
+            width: 100%;
+            transition: all 0.8s ease;
+            animation: messagePulse 8s ease-in-out infinite;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .love-message-card::before {
+            content: '';
+            position: absolute;
+            top: -100%;
+            left: -100%;
+            width: 300%;
+            height: 300%;
+            background: radial-gradient(circle at center, rgba(255, 215, 0, 0.02), transparent 50%);
+            animation: messageGlow 10s ease-in-out infinite;
+        }
+
+        @keyframes messageGlow {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.2) rotate(10deg); }
+        }
+
+        @keyframes messagePulse {
+            0%, 100% { border-color: rgba(255, 215, 0, 0.04); }
+            50% { border-color: rgba(255, 215, 0, 0.1); }
+        }
+
+        .love-message-card .day-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.08), rgba(255, 50, 100, 0.04));
+            padding: 5px 20px;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            color: #ffd700;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            border: 1px solid rgba(255, 215, 0, 0.06);
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+
+        .love-message-card .love-text {
+            color: rgba(255, 240, 245, 0.9);
+            font-size: 1.3rem;
+            font-weight: 300;
+            line-height: 2;
+            letter-spacing: 0.5px;
+            min-height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             position: relative;
             z-index: 1;
         }
 
-        /* ==========================================================
-                   رسالة الحب (تكتب نفسها)
-                ========================================================== */
-        .love-words {
-            min-height: 90px;
-            margin: 12px 0 18px;
-            padding: 5px 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .love-words p {
-            color: rgba(255, 235, 240, 0.8);
-            font-size: 1.3rem;
-            font-weight: 300;
-            line-height: 1.9;
-            letter-spacing: 0.5px;
-        }
-
-        .love-words .rose-highlight {
-            color: #ff6b8a;
+        .love-message-card .love-text .highlight-rose {
+            color: #ffd700;
             font-weight: 400;
+            animation: highlightPulse 2.5s ease-in-out infinite;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.1);
+        }
+
+        @keyframes highlightPulse {
+            0%, 100% { opacity: 0.6; text-shadow: 0 0 20px rgba(255, 215, 0, 0.05); }
+            50% { opacity: 1; text-shadow: 0 0 40px rgba(255, 215, 0, 0.15); }
         }
 
         /* ==========================================================
-                   الزر الرومانسي
+                   حاوية الأزرار - تصميم شبكي فاخر
                 ========================================================== */
-        .btn-romantic {
-            background: transparent;
-            border: 1.5px solid rgba(255, 107, 138, 0.25);
-            color: #ff8aa8;
-            padding: 15px 40px;
-            border-radius: 60px;
-            font-size: 1rem;
-            font-weight: 500;
+        .gifts-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin: 15px 0 10px;
+        }
+
+        .gift-btn {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.02), rgba(255, 50, 100, 0.02));
+            border: 1.5px solid rgba(255, 215, 0, 0.06);
+            border-radius: 50px;
+            padding: 14px 10px;
             cursor: pointer;
-            transition: all 0.6s ease;
-            letter-spacing: 4px;
+            transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            color: rgba(255, 215, 0, 0.3);
+            font-family: 'Cairo', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 2px;
             text-transform: uppercase;
             position: relative;
             overflow: hidden;
-            font-family: 'Cairo', sans-serif;
-            margin-top: 0px;
-            width: 100%;
+            backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            text-decoration: none;
         }
 
-        .btn-romantic::before {
+        .gift-btn .gift-icon {
+            font-size: 1.8rem;
+            transition: transform 0.6s ease;
+        }
+
+        .gift-btn .gift-label {
+            font-size: 0.65rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            color: rgba(255, 215, 0, 0.2);
+            transition: color 0.6s ease;
+        }
+
+        .gift-btn::before {
             content: '';
             position: absolute;
-            top: 0;
+            top: -100%;
             left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 107, 138, 0.08), transparent);
-            transition: left 0.8s ease;
+            width: 300%;
+            height: 300%;
+            background: radial-gradient(circle at center, rgba(255, 215, 0, 0.03), transparent 60%);
+            opacity: 0;
+            transition: opacity 0.6s ease;
         }
 
-        .btn-romantic:hover::before {
-            left: 100%;
+        .gift-btn:hover::before {
+            opacity: 1;
         }
 
-        .btn-romantic:hover {
-            background: rgba(255, 107, 138, 0.06);
-            border-color: rgba(255, 107, 138, 0.5);
-            box-shadow: 0 0 50px rgba(255, 107, 138, 0.08), inset 0 0 50px rgba(255, 107, 138, 0.02);
-            transform: translateY(-2px);
-            color: #ffb6c1;
+        .gift-btn:hover {
+            border-color: rgba(255, 215, 0, 0.2);
+            background: rgba(255, 215, 0, 0.03);
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 10px 40px rgba(255, 215, 0, 0.04);
         }
 
-        .btn-romantic:active {
-            transform: scale(0.96);
+        .gift-btn:hover .gift-icon {
+            transform: scale(1.2) rotate(10deg);
+        }
+
+        .gift-btn:hover .gift-label {
+            color: rgba(255, 215, 0, 0.5);
+        }
+
+        .gift-btn:active {
+            transform: scale(0.95);
+        }
+
+        .gift-btn.active {
+            border-color: rgba(255, 215, 0, 0.15);
+            background: rgba(255, 215, 0, 0.03);
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.03);
+        }
+
+        .gift-btn.active .gift-label {
+            color: rgba(255, 215, 0, 0.4);
         }
 
         /* ==========================================================
-                   صندوق المفاجأة (سحري)
+                   زر الموسيقى - تصميم خاص مع تأثير الدوران
                 ========================================================== */
-        .surprise-magic {
-            margin-top: 22px;
-            padding: 25px 20px;
-            background: rgba(255, 107, 138, 0.03);
-            border: 1px solid rgba(255, 107, 138, 0.08);
-            border-radius: 40px;
-            display: none;
-            animation: magicReveal 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.1);
+        .gift-btn.song-btn {
+            grid-column: span 2;
+            padding: 18px 10px;
+            border-color: rgba(255, 215, 0, 0.1);
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.04), rgba(255, 50, 100, 0.02));
+            position: relative;
         }
 
-        .surprise-magic.show {
+        .gift-btn.song-btn .gift-icon {
+            font-size: 2.4rem;
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            display: inline-block;
+        }
+
+        /* تأثير الدوران عند تشغيل الأغنية */
+        .gift-btn.song-btn.playing .gift-icon {
+            animation: spinMusic 3s linear infinite;
+            color: #ffd700;
+        }
+
+        @keyframes spinMusic {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.1); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+
+        .gift-btn.song-btn .gift-label {
+            font-size: 0.8rem;
+            letter-spacing: 5px;
+            transition: all 0.6s ease;
+        }
+
+        .gift-btn.song-btn.playing .gift-label {
+            color: rgba(255, 215, 0, 0.6);
+            letter-spacing: 7px;
+        }
+
+        /* تأثير توهج حول زر الموسيقى */
+        .gift-btn.song-btn::after {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            border-radius: 52px;
+            background: linear-gradient(45deg, rgba(255, 215, 0, 0.1), rgba(255, 50, 100, 0.05), rgba(255, 215, 0, 0.1));
+            opacity: 0;
+            transition: opacity 0.8s ease;
+            z-index: -1;
+        }
+
+        .gift-btn.song-btn.playing::after {
+            opacity: 1;
+            animation: borderPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes borderPulse {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.8; }
+        }
+
+        .gift-btn.song-btn:hover {
+            border-color: rgba(255, 215, 0, 0.2);
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 10px 50px rgba(255, 215, 0, 0.06);
+        }
+
+        .gift-btn.song-btn.playing:hover {
+            box-shadow: 0 10px 60px rgba(255, 215, 0, 0.1);
+        }
+
+        /* ==========================================================
+                   صندوق عرض الهدية
+                ========================================================== */
+        .gift-display {
+            margin-top: 18px;
+            padding: 25px 20px;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.02), rgba(255, 50, 100, 0.02));
+            border: 1px solid rgba(255, 215, 0, 0.05);
+            border-radius: 60px;
+            min-height: 100px;
+            display: none;
+            animation: boxReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gift-display.show {
             display: block;
         }
 
-        @keyframes magicReveal {
+        .gift-display::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(255, 215, 0, 0.02), transparent 50%);
+            animation: boxGlow 6s ease-in-out infinite;
+        }
+
+        @keyframes boxGlow {
+            0%, 100% { transform: scale(1) rotate(0deg); }
+            50% { transform: scale(1.1) rotate(5deg); }
+        }
+
+        @keyframes boxReveal {
             0% {
                 opacity: 0;
-                transform: scale(0.7) rotate(-5deg) translateY(30px);
+                transform: perspective(600px) rotateX(-20deg) scale(0.8) translateY(30px);
             }
             100% {
                 opacity: 1;
-                transform: scale(1) rotate(0deg) translateY(0);
+                transform: perspective(600px) rotateX(0deg) scale(1) translateY(0);
             }
         }
 
-        .surprise-magic .big-rose {
+        .gift-display .gift-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .gift-display .gift-big-icon {
             font-size: 4.5rem;
             display: block;
             margin-bottom: 8px;
-            animation: roseDance 2s ease-in-out infinite;
+            animation: iconDance 3s ease-in-out infinite;
+            filter: drop-shadow(0 0 40px rgba(255, 215, 0, 0.1));
         }
 
-        @keyframes roseDance {
-            0%,
-            100% {
-                transform: rotate(-5deg) scale(1);
-            }
-            50% {
-                transform: rotate(5deg) scale(1.1);
-            }
+        @keyframes iconDance {
+            0%, 100% { transform: rotate(-8deg) scale(1) translateY(0); }
+            25% { transform: rotate(8deg) scale(1.1) translateY(-8px); }
+            50% { transform: rotate(-4deg) scale(0.95) translateY(4px); }
+            75% { transform: rotate(4deg) scale(1.05) translateY(-4px); }
         }
 
-        .surprise-magic .magic-msg {
-            color: #ffb6c1;
-            font-size: 1.8rem;
+        .gift-display .gift-title {
+            color: #ffd700;
+            font-size: 1.5rem;
             font-family: 'Great Vibes', cursive;
             letter-spacing: 1px;
+            line-height: 1.4;
+            text-shadow: 0 0 40px rgba(255, 215, 0, 0.05);
         }
 
-        .surprise-magic .magic-sub {
-            color: rgba(255, 182, 193, 0.3);
-            font-size: 0.85rem;
-            margin-top: 8px;
-            letter-spacing: 5px;
+        .gift-display .gift-desc {
+            color: rgba(255, 215, 0, 0.2);
+            font-size: 0.8rem;
+            margin-top: 6px;
+            letter-spacing: 4px;
+            font-weight: 300;
+        }
+
+        .gift-display .gift-from {
+            color: rgba(255, 215, 0, 0.1);
+            font-size: 0.65rem;
+            margin-top: 10px;
+            letter-spacing: 6px;
+            text-transform: uppercase;
         }
 
         /* ==========================================================
-                   أيقونات رومانسية (بدل الصور)
+                   أيقونات تفاعلية
                 ========================================================== */
-        .icons-romantic {
+        .icons-interactive {
             display: flex;
             justify-content: center;
-            gap: 18px;
-            margin-top: 25px;
+            gap: 15px;
+            margin-top: 20px;
             flex-wrap: wrap;
         }
 
-        .icons-romantic .icon-item {
+        .icons-interactive .icon-item {
             width: 60px;
             height: 60px;
-            border-radius: 30px;
-            border: 1px solid rgba(255, 150, 180, 0.06);
-            background: rgba(255, 150, 180, 0.02);
+            border-radius: 35px;
+            border: 1px solid rgba(255, 215, 0, 0.04);
+            background: rgba(255, 215, 0, 0.01);
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 2rem;
-            transition: all 0.5s ease;
+            transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
             cursor: pointer;
-            color: rgba(255, 150, 180, 0.15);
+            color: rgba(255, 215, 0, 0.08);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
         }
 
-        .icons-romantic .icon-item:hover {
-            border-color: rgba(255, 107, 138, 0.2);
-            background: rgba(255, 107, 138, 0.04);
-            transform: scale(1.1) translateY(-3px);
-            color: #ff6b8a;
-            box-shadow: 0 0 30px rgba(255, 107, 138, 0.05);
+        .icons-interactive .icon-item::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(255, 215, 0, 0.02), transparent 60%);
+            opacity: 0;
+            transition: opacity 0.6s ease;
+        }
+
+        .icons-interactive .icon-item:hover::before {
+            opacity: 1;
+        }
+
+        .icons-interactive .icon-item:hover {
+            border-color: rgba(255, 215, 0, 0.15);
+            background: rgba(255, 215, 0, 0.03);
+            transform: translateY(-8px) scale(1.1) rotate(5deg);
+            color: #ffd700;
+            box-shadow: 0 15px 50px rgba(255, 215, 0, 0.04);
         }
 
         /* ==========================================================
                    تذييل
                 ========================================================== */
-        .footer-romantic {
-            margin-top: 22px;
-            color: rgba(255, 150, 180, 0.08);
-            font-size: 0.65rem;
-            letter-spacing: 5px;
+        .footer-elegant {
+            margin-top: 20px;
+            color: rgba(255, 215, 0, 0.04);
+            font-size: 0.6rem;
+            letter-spacing: 6px;
             text-transform: uppercase;
+            font-weight: 100;
+            animation: footerFade 6s ease-in-out infinite;
+        }
+
+        @keyframes footerFade {
+            0%, 100% { opacity: 0.2; letter-spacing: 6px; }
+            50% { opacity: 0.6; letter-spacing: 10px; }
         }
 
         /* ==========================================================
@@ -434,243 +748,587 @@
                 ========================================================== */
         @media (max-width: 480px) {
             .card {
-                padding: 30px 18px 25px;
-                border-radius: 40px;
+                padding: 30px 15px 25px;
+                border-radius: 50px;
+                max-height: 98vh;
             }
             .main-title {
-                font-size: 2.6rem;
+                font-size: 3rem;
             }
-            .counter-rose .number {
-                font-size: 3.2rem;
+            .counter-luxury .number {
+                font-size: 3.8rem;
             }
-            .love-words p {
-                font-size: 1.05rem;
+            .love-message-card .love-text {
+                font-size: 1.1rem;
+                min-height: 50px;
             }
-            .btn-romantic {
-                font-size: 0.8rem;
-                padding: 13px 20px;
-                letter-spacing: 3px;
+            .gifts-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
             }
-            .icons-romantic .icon-item {
+            .gift-btn {
+                padding: 12px 8px;
+                font-size: 0.65rem;
+            }
+            .gift-btn .gift-icon {
+                font-size: 1.5rem;
+            }
+            .gift-btn .gift-label {
+                font-size: 0.55rem;
+                letter-spacing: 2px;
+            }
+            .gift-btn.song-btn .gift-icon {
+                font-size: 2rem;
+            }
+            .gift-btn.song-btn .gift-label {
+                font-size: 0.7rem;
+            }
+            .gift-display .gift-big-icon {
+                font-size: 3.5rem;
+            }
+            .gift-display .gift-title {
+                font-size: 1.2rem;
+            }
+            .sub-romantic {
+                font-size: 0.65rem;
+                letter-spacing: 8px;
+            }
+            .luxury-deco {
+                font-size: 1.5rem;
+                letter-spacing: 12px;
+            }
+            .love-message-card {
+                padding: 15px 12px;
+            }
+            .counter-luxury {
+                padding: 15px 12px;
+            }
+            .icons-interactive .icon-item {
                 width: 50px;
                 height: 50px;
                 font-size: 1.6rem;
             }
-            .sub-romantic {
-                font-size: 0.7rem;
-                letter-spacing: 6px;
+        }
+
+        @media (max-width: 380px) {
+            .gifts-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 6px;
             }
-            .surprise-magic .magic-msg {
-                font-size: 1.4rem;
+            .gift-btn {
+                padding: 10px 6px;
+                font-size: 0.55rem;
             }
-            .rose-deco {
-                font-size: 1.5rem;
-                letter-spacing: 8px;
+            .gift-btn .gift-icon {
+                font-size: 1.2rem;
             }
+        }
+
+        /* ==========================================================
+                   مؤشر تشغيل الأغنية
+                ========================================================== */
+        .music-status {
+            color: rgba(255, 215, 0, 0.1);
+            font-size: 0.6rem;
+            letter-spacing: 4px;
+            margin-top: 5px;
+            animation: statusPulse 3s ease-in-out infinite;
+        }
+
+        @keyframes statusPulse {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 0.6; }
         }
     </style>
 </head>
 <body>
 
-    <!-- ====== خلفية سحرية ====== -->
-    <div class="bg-magic"></div>
+    <!-- ====== خلفية ====== -->
+    <div class="bg-magic" id="bgMagic"></div>
 
-    <!-- ====== نجوم متلألئة ====== -->
-    <div class="stars" id="starsContainer"></div>
+    <!-- ====== جسيمات ====== -->
+    <div class="particles-system" id="particlesSystem"></div>
 
-    <!-- ====== البطاقة الرومانسية ====== -->
-    <div class="card">
+    <!-- ====== مشغل الأغنية المخفي ====== -->
+    <audio id="musicPlayer" loop style="display: none;">
+        <source src="al-fatena.mp3" type="audio/mpeg">
+    </audio>
 
-        <!-- زخرفة ورد -->
-        <div class="rose-deco">🌹 ✦ 🌹</div>
+    <!-- ====== البطاقة الرئيسية ====== -->
+    <div class="card" id="mainCard">
+
+        <!-- زخرفة -->
+        <div class="luxury-deco">✦ ✦ ✦ ✦ ✦</div>
+
+        <!-- مؤشر الأغنية -->
+        <div class="music-status" id="musicStatus">🎵 ♫ الفاتنة - ماجد المهندس ♫ 🎵</div>
 
         <!-- العنوان -->
-        <h1 class="main-title">بداية حب</h1>
+        <h1 class="main-title">حبٌ بلا حدود</h1>
         <p class="sub-romantic">من <span>مراد</span> • إلى <span>أسيل</span></p>
 
         <!-- عداد الأيام -->
-        <div class="counter-rose">
+        <div class="counter-luxury">
             <span class="number" id="daysCount">0</span>
-            <span class="label">يوم من بداية الجميل</span>
+            <span class="label">يوم من الحب الأبدي</span>
         </div>
 
-        <!-- رسالة الحب -->
-        <div class="love-words">
-            <p id="loveMessage">🌸</p>
+        <!-- رسائل الحب -->
+        <div class="love-messages-container">
+            <div class="love-message-card" id="loveCard">
+                <span class="day-badge" id="dayBadge">اليوم الأول</span>
+                <div class="love-text" id="loveText">
+                    🌹 بداية كل شيء جميل
+                </div>
+            </div>
         </div>
 
-        <!-- الزر السحري -->
-        <button class="btn-romantic" id="magicBtn">✦ إكتشفي السحر ✦</button>
-
-        <!-- صندوق المفاجأة -->
-        <div class="surprise-magic" id="magicBox">
-            <span class="big-rose">🌹</span>
-            <p class="magic-msg">أنتِ بداية كل شيء جميل</p>
-            <p class="magic-sub">— مراد</p>
+        <!-- ====== شبكة الهدايا الرومانسية ====== -->
+        <div class="gifts-grid" id="giftsGrid">
+            <!-- زر الموسيقى - لا ينقل إلى يوتيوب، مع تأثير دوران -->
+            <button class="gift-btn song-btn" id="musicToggleBtn">
+                <span class="gift-icon">🎵</span>
+                <span class="gift-label">♫ الفاتنة - ماجد المهندس ♫</span>
+            </button>
+            
+            <button class="gift-btn" data-gift="0">
+                <span class="gift-icon">💎</span>
+                <span class="gift-label">جوهرة نادرة</span>
+            </button>
+            <button class="gift-btn" data-gift="1">
+                <span class="gift-icon">🌹</span>
+                <span class="gift-label">باقة ورد</span>
+            </button>
+            <button class="gift-btn" data-gift="2">
+                <span class="gift-icon">💖</span>
+                <span class="gift-label">قلب أبدي</span>
+            </button>
+            <button class="gift-btn" data-gift="3">
+                <span class="gift-icon">✨</span>
+                <span class="gift-label">نجمة حب</span>
+            </button>
+            <button class="gift-btn" data-gift="4">
+                <span class="gift-icon">🌙</span>
+                <span class="gift-label">قمر العمر</span>
+            </button>
+            <button class="gift-btn" data-gift="5">
+                <span class="gift-icon">💫</span>
+                <span class="gift-label">حلم يتحقق</span>
+            </button>
+            <button class="gift-btn" data-gift="6">
+                <span class="gift-icon">🌸</span>
+                <span class="gift-label">زهرة الروح</span>
+            </button>
+            <button class="gift-btn" data-gift="7">
+                <span class="gift-icon">⭐</span>
+                <span class="gift-label">نجم الأماني</span>
+            </button>
         </div>
 
-        <!-- أيقونات رومانسية -->
-        <div class="icons-romantic">
+        <!-- ====== عرض الهدية ====== -->
+        <div class="gift-display" id="giftDisplay">
+            <div class="gift-content">
+                <span class="gift-big-icon" id="giftBigIcon">💎</span>
+                <p class="gift-title" id="giftTitle">أنتِ جوهرة حياتي</p>
+                <p class="gift-desc" id="giftDesc">كل يوم معكِ اكتشاف جديد لجمالكِ</p>
+                <p class="gift-from">— من قلب مراد إلى روح أسيل —</p>
+            </div>
+        </div>
+
+        <!-- أيقونات تفاعلية -->
+        <div class="icons-interactive">
             <div class="icon-item" title="حب">💕</div>
             <div class="icon-item" title="شوق">🌙</div>
             <div class="icon-item" title="أبدية">✨</div>
             <div class="icon-item" title="قلب">❤️</div>
+            <div class="icon-item" title="ورد">🌹</div>
         </div>
 
         <!-- تذييل -->
-        <div class="footer-romantic">✦ كُتب بكود من قلب يهواكِ ✦</div>
+        <div class="footer-elegant">✦ كُتب بكود من قلب يهواكِ ✦</div>
     </div>
 
     <!-- ========================================================== -->
     <script>
         // ==========================================================
-        // 1. توليد النجوم المتلألئة
+        // 0. نظام تشغيل الموسيقى مع زر التحكم
         // ==========================================================
-        (function createStars() {
-            const container = document.getElementById('starsContainer');
+        const audio = document.getElementById('musicPlayer');
+        const musicBtn = document.getElementById('musicToggleBtn');
+        const musicStatus = document.getElementById('musicStatus');
+        let isPlaying = false;
+
+        function toggleMusic() {
+            if (audio.paused) {
+                audio.play().then(() => {
+                    isPlaying = true;
+                    musicBtn.classList.add('playing');
+                    musicStatus.textContent = '🎵 ♫ الفاتنة - ماجد المهندس ♫ 🎵';
+                    musicStatus.style.color = 'rgba(255,215,0,0.4)';
+                }).catch(e => {
+                    console.log('⚠️ يرجى النقر على الصفحة أولاً');
+                });
+            } else {
+                audio.pause();
+                isPlaying = false;
+                musicBtn.classList.remove('playing');
+                musicStatus.textContent = '⏸ ♫ الفاتنة - ماجد المهندس ♫ ⏸';
+                musicStatus.style.color = 'rgba(255,215,0,0.1)';
+            }
+        }
+
+        // عند الضغط على زر الموسيقى
+        musicBtn.addEventListener('click', toggleMusic);
+
+        // محاولة التشغيل التلقائي عند فتح الصفحة
+        setTimeout(() => {
+            audio.volume = 0.8;
+            audio.play().then(() => {
+                isPlaying = true;
+                musicBtn.classList.add('playing');
+                musicStatus.textContent = '🎵 ♫ الفاتنة - ماجد المهندس ♫ 🎵';
+                musicStatus.style.color = 'rgba(255,215,0,0.4)';
+            }).catch(e => {
+                console.log('⏳ ننتظر تفاعل المستخدم لتشغيل الموسيقى');
+                // عند أول نقرة على الصفحة، تشغل الموسيقى
+                document.addEventListener('click', function firstClick() {
+                    if (!isPlaying) {
+                        audio.play().then(() => {
+                            isPlaying = true;
+                            musicBtn.classList.add('playing');
+                            musicStatus.textContent = '🎵 ♫ الفاتنة - ماجد المهندس ♫ 🎵';
+                            musicStatus.style.color = 'rgba(255,215,0,0.4)';
+                        }).catch(err => console.log('❌ خطأ:', err));
+                    }
+                    document.removeEventListener('click', firstClick);
+                }, { once: true });
+            });
+        }, 500);
+
+        // ==========================================================
+        // 1. الجسيمات
+        // ==========================================================
+        (function createParticles() {
+            const container = document.getElementById('particlesSystem');
+            const types = ['gold', 'rose'];
+            const emojis = ['✨', '💎', '🌟', '💫', '⭐'];
+
             for (let i = 0; i < 60; i++) {
-                const star = document.createElement('div');
-                star.className = 'star';
-                star.style.left = Math.random() * 100 + '%';
-                const size = Math.random() * 3 + 1.5;
-                star.style.width = size + 'px';
-                star.style.height = size + 'px';
-                star.style.animationDuration = (Math.random() * 14 + 10) + 's';
-                star.style.animationDelay = (Math.random() * 12) + 's';
-                star.style.boxShadow =
-                    `0 0 ${Math.random() * 30 + 10}px rgba(255,182,193,${Math.random() * 0.3 + 0.1})`;
-                container.appendChild(star);
+                const p = document.createElement('div');
+                p.className = 'particle-x';
+                const isEmoji = Math.random() > 0.7;
+                if (isEmoji) {
+                    p.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                    p.style.fontSize = (Math.random() * 20 + 12) + 'px';
+                    p.style.filter = 'drop-shadow(0 0 10px rgba(255,215,0,0.1))';
+                } else {
+                    const type = types[Math.floor(Math.random() * types.length)];
+                    p.className = `particle-x ${type}`;
+                    const size = Math.random() * 6 + 3;
+                    p.style.width = size + 'px';
+                    p.style.height = size + 'px';
+                }
+                p.style.left = Math.random() * 100 + '%';
+                p.style.animationDuration = (Math.random() * 20 + 15) + 's';
+                p.style.animationDelay = (Math.random() * 20) + 's';
+                container.appendChild(p);
             }
         })();
 
         // ==========================================================
-        // 2. عداد الأيام (غيّر التاريخ هنا)
+        // 2. عداد الأيام
         // ==========================================================
-        const startLove = new Date('2026-07-14'); // ⬅️ غيّره لتاريخ بدايتكما
+        const startLove = new Date('2026-07-14');
 
         function updateDays() {
             const now = new Date();
             const diff = Math.floor((now - startLove) / (1000 * 60 * 60 * 24));
-            document.getElementById('daysCount').textContent = diff >= 0 ? diff : 0;
+            const days = diff >= 0 ? diff : 0;
+            document.getElementById('daysCount').textContent = days;
+            return days;
         }
         updateDays();
 
         // ==========================================================
-        // 3. رسالة حب تكتب نفسها (رومانسية جداً)
+        // 3. رسائل الحب
         // ==========================================================
-        const romanticText = 'أسيل، أنتِ ♥ بداية حبي ♥ ونهاية بحثي';
-        let idx = 0;
-        const msgEl = document.getElementById('loveMessage');
+        const loveMessages = [
+            { day: 1, text: '🌹 بداية كل شيء جميل' },
+            { day: 2, text: '💕 أنتِ نور في طريقي' },
+            { day: 3, text: '✨ معكِ كل يوم حكاية جديدة' },
+            { day: 4, text: '🌟 ابتسامتكِ تغيّر الكون' },
+            { day: 5, text: '💖 نبض قلبي ينبض باسمكِ' },
+            { day: 6, text: '🌙 أنتِ قمر حياتي' },
+            { day: 7, text: '🌸 روحكِ تشبه الربيع' },
+            { day: 8, text: '☀️ أنتِ صباحي الجميل' },
+            { day: 9, text: '💎 وجودكِ أثمن من كل شيء' },
+            { day: 10, text: '🌺 حبكِ ينمو في قلبي كل يوم' },
+            { day: 11, text: '✨ معكِ كل لحظة سحرية' },
+            { day: 12, text: '💕 أنتِ بداية ونهاية كل جميل' },
+            { day: 13, text: '🌹 عطركِ يملأ أيامي' },
+            { day: 14, text: '🌟 أنتِ نجمتي في سماء عمري' },
+            { day: 15, text: '💖 أحبكِ أكثر من كل شيء' },
+            { day: 16, text: '🌙 ليالينا معاً لا تنسى' },
+            { day: 17, text: '🌸 أنتِ زهرة روحي' },
+            { day: 18, text: '☀️ كل صباح معكِ جديد' },
+            { day: 19, text: '💎 أنتِ كنزي الثمين' },
+            { day: 20, text: '🌺 حبنا حكاية تروى للأبد' },
+            { day: 21, text: '✨ في عينيكِ أرى الكون' },
+            { day: 22, text: '💕 قلبان في نبض واحد' },
+            { day: 23, text: '🌹 أنتِ وردتي التي لا تذبل' },
+            { day: 24, text: '🌟 حلمي أصبح حقيقة معكِ' },
+            { day: 25, text: '💖 كل يوم معكِ أفضل من قبله' },
+            { day: 26, text: '🌙 أنتِ قمر ينير ظلامي' },
+            { day: 27, text: '🌸 بكِ تكتمل فرحتي' },
+            { day: 28, text: '☀️ أنتِ دفء أيامي' },
+            { day: 29, text: '💎 حبكِ أغلى من كل الجواهر' },
+            { day: 30, text: '🌺 بدايتنا كانت أجمل قرار' },
+            { day: 31, text: '✨ معكِ الحياة أجمل' },
+            { day: 32, text: '💕 أنتِ مصدر إلهامي' },
+            { day: 33, text: '🌹 كل يوم معكِ عيد' },
+            { day: 34, text: '🌟 أنتِ ضوء القمر في ليلي' },
+            { day: 35, text: '💖 حبكِ يملأ فراغ روحي' },
+            { day: 36, text: '🌙 أنتِ رفيقة دربي' },
+            { day: 37, text: '🌸 ابتسامتكِ تفتح الأبواب' },
+            { day: 38, text: '☀️ أنتِ شمسي الدافئة' },
+            { day: 39, text: '💎 أنتِ درتي الثمينة' },
+            { day: 40, text: '🌺 حبنا يزهر كل يوم' },
+            { day: 41, text: '✨ أنتِ سحر الحياة' },
+            { day: 42, text: '💕 نبضات قلبي لكِ' },
+            { day: 43, text: '🌹 أنتِ وردة عمري' },
+            { day: 44, text: '🌟 معكِ كل شيء ممكن' },
+            { day: 45, text: '💖 أنتِ حلمي الجميل' },
+            { day: 46, text: '🌙 أنتِ رفيقة الروح' },
+            { day: 47, text: '🌸 حضوركِ يبهج القلب' },
+            { day: 48, text: '☀️ أنتِ دفء المشاعر' },
+            { day: 49, text: '💎 أنتِ جوهرة حياتي' },
+            { day: 50, text: '🌺 حبنا أبدي لا ينتهي' },
+        ];
 
-        function typeRomantic() {
-            if (idx < romanticText.length) {
-                const ch = romanticText.charAt(idx);
-                if (ch === '♥') {
-                    msgEl.innerHTML += ' <span class="rose-highlight">♥</span> ';
-                } else {
-                    msgEl.textContent += ch;
-                }
-                idx++;
-                setTimeout(typeRomantic, 90);
-            }
+        function getLoveMessage(days) {
+            if (days < 0) days = 0;
+            const found = loveMessages.find(m => m.day === days + 1);
+            if (found) return found;
+            const index = days % loveMessages.length;
+            return loveMessages[index];
         }
 
-        window.addEventListener('load', function() {
-            setTimeout(typeRomantic, 500);
-        });
+        function updateLoveMessage() {
+            const days = updateDays();
+            const msg = getLoveMessage(days);
 
-        // ==========================================================
-        // 4. زر المفاجأة السحري
-        // ==========================================================
-        const magicBtn = document.getElementById('magicBtn');
-        const magicBox = document.getElementById('magicBox');
+            document.getElementById('dayBadge').textContent = `اليوم ${days + 1}`;
+            const loveText = document.getElementById('loveText');
 
-        magicBtn.addEventListener('click', function() {
-            magicBox.classList.toggle('show');
+            const fullText = msg.text;
+            loveText.textContent = '';
+            let charIndex = 0;
 
-            if (magicBox.classList.contains('show')) {
-                magicBtn.textContent = '✦ أخفي السحر ✦';
-                // إطلاق ورد متطاير
-                launchRoses();
-                // تغيير الأيقونة
-                document.querySelector('.surprise-magic .big-rose').textContent = '💖';
-                setTimeout(() => {
-                    document.querySelector('.surprise-magic .big-rose').textContent = '🌹';
-                }, 1200);
-            } else {
-                magicBtn.textContent = '✦ إكتشفي السحر ✦';
+            function typeChar() {
+                if (charIndex < fullText.length) {
+                    const ch = fullText.charAt(charIndex);
+                    if (ch === '♥' || ch === '❤' || ch === '💕' || ch === '💖' || ch === '💎' || ch === '✨' || ch === '🌟' || ch === '🌹') {
+                        loveText.innerHTML += ` <span class="highlight-rose">${ch}</span> `;
+                    } else {
+                        loveText.textContent += ch;
+                    }
+                    charIndex++;
+                    setTimeout(typeChar, 50);
+                }
             }
-        });
+            typeChar();
+
+            const bg = document.getElementById('bgMagic');
+            const hues = [
+                'radial-gradient(ellipse at 20% 30%, #1a0a12 0%, #0d0508 50%, #050208 100%)',
+                'radial-gradient(ellipse at 30% 40%, #1a0a15 0%, #0d0810 50%, #05030a 100%)',
+                'radial-gradient(ellipse at 40% 20%, #120a18 0%, #080510 50%, #030208 100%)',
+                'radial-gradient(ellipse at 25% 50%, #1a0815 0%, #0d0510 50%, #05020a 100%)',
+                'radial-gradient(ellipse at 35% 30%, #150a1a 0%, #0a0515 50%, #050208 100%)',
+            ];
+            const colorIndex = days % hues.length;
+            bg.style.background = hues[colorIndex];
+        }
+
+        updateLoveMessage();
 
         // ==========================================================
-        // 5. إطلاق ورد وقلوب متطايرة
+        // 4. نظام الهدايا الرومانسية
         // ==========================================================
-        function launchRoses() {
-            const emojis = ['🌹', '❤️', '💕', '✨', '🌸', '💖'];
-            for (let i = 0; i < 35; i++) {
+        const giftsData = [{
+            icon: '💎',
+            title: 'أنتِ جوهرة حياتي',
+            desc: 'كل يوم معكِ اكتشاف جديد لجمالكِ',
+            emojis: ['💎', '✨', '💖', '🌟']
+        }, {
+            icon: '🌹',
+            title: 'باقة من الحب الأبدي',
+            desc: 'كل وردة تحمل نبضة من قلبي',
+            emojis: ['🌹', '🌸', '💕', '🌺']
+        }, {
+            icon: '💖',
+            title: 'قلب يدق باسمكِ',
+            desc: 'كل نبضة تقول أحبكِ بلا حدود',
+            emojis: ['💖', '❤️', '💕', '♥️']
+        }, {
+            icon: '✨',
+            title: 'أنتِ نجمتي الساطعة',
+            desc: 'في سماء عمري أنتِ ألمع نجم',
+            emojis: ['✨', '🌟', '⭐', '💫']
+        }, {
+            icon: '🌙',
+            title: 'قمر يسكن روحي',
+            desc: 'أنتِ من يضيء ليالي عمري',
+            emojis: ['🌙', '🌝', '⭐', '✨']
+        }, {
+            icon: '💫',
+            title: 'حلم تحقق على أرض الواقع',
+            desc: 'وجودكِ هو أجمل ما حدث لي',
+            emojis: ['💫', '✨', '🌟', '⭐']
+        }, {
+            icon: '🌸',
+            title: 'زهرة نادرة الجمال',
+            desc: 'أنتِ زهرة لا تذبل في حديقتي',
+            emojis: ['🌸', '🌹', '💕', '🌺']
+        }, {
+            icon: '⭐',
+            title: 'نجم يحقق الأماني',
+            desc: 'كل أمنياتي تحققت عندما عرفتكِ',
+            emojis: ['⭐', '🌟', '✨', '💫']
+        }];
+
+        let currentGift = -1;
+        const giftDisplay = document.getElementById('giftDisplay');
+        const giftBigIcon = document.getElementById('giftBigIcon');
+        const giftTitle = document.getElementById('giftTitle');
+        const giftDesc = document.getElementById('giftDesc');
+        const giftBtns = document.querySelectorAll('.gift-btn:not(.song-btn)');
+
+        function showGift(index) {
+            const gift = giftsData[index];
+            if (!gift) return;
+
+            giftBtns.forEach(btn => btn.classList.remove('active'));
+
+            giftBtns.forEach((btn, i) => {
+                if (i === index) {
+                    btn.classList.add('active');
+                }
+            });
+
+            currentGift = index;
+
+            giftDisplay.classList.remove('show');
+            setTimeout(() => {
+                giftBigIcon.textContent = gift.icon;
+                giftTitle.textContent = gift.title;
+                giftDesc.textContent = gift.desc;
+                giftDisplay.classList.add('show');
+                launchGiftMagic(gift.emojis);
+            }, 150);
+        }
+
+        function launchGiftMagic(emojis) {
+            const total = 30;
+            for (let i = 0; i < total; i++) {
                 const el = document.createElement('div');
                 el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
                 el.style.position = 'fixed';
-                el.style.fontSize = (Math.random() * 28 + 16) + 'px';
+                const size = Math.random() * 25 + 14;
+                el.style.fontSize = size + 'px';
                 el.style.left = (Math.random() * 90 + 5) + 'vw';
-                el.style.top = '-50px';
+                el.style.top = '-60px';
                 el.style.pointerEvents = 'none';
                 el.style.zIndex = '9999';
                 el.style.opacity = '0';
-                el.style.transition = 'all 4s cubic-bezier(0.15, 0.8, 0.2, 1)';
-                el.style.filter = 'drop-shadow(0 0 20px rgba(255,107,138,0.3))';
-                el.style.transform = 'rotate(' + (Math.random() * 60 - 30) + 'deg)';
+                el.style.transition = `all ${Math.random() * 2 + 2.5}s cubic-bezier(0.1, 0.9, 0.2, 1)`;
+                el.style.filter = `drop-shadow(0 0 ${size * 0.5}px rgba(255,215,0,0.2))`;
+                const rotation = Math.random() * 720 - 360;
+                el.style.transform = `rotate(${rotation}deg) scale(0.2)`;
                 document.body.appendChild(el);
 
                 requestAnimationFrame(() => {
                     el.style.opacity = '0.9';
-                    el.style.top = (Math.random() * 70 + 15) + 'vh';
-                    el.style.left = (parseFloat(el.style.left) + (Math.random() - 0.5) * 25) + 'vw';
-                    el.style.transform = 'rotate(' + (Math.random() * 360) + 'deg)';
+                    const topPos = Math.random() * 70 + 10;
+                    el.style.top = topPos + 'vh';
+                    const leftOffset = (Math.random() - 0.5) * 30;
+                    el.style.left = (parseFloat(el.style.left) + leftOffset) + 'vw';
+                    el.style.transform = `rotate(${rotation + 360}deg) scale(1.1)`;
                 });
 
                 setTimeout(() => {
                     el.style.opacity = '0';
-                    setTimeout(() => el.remove(), 600);
-                }, 4000);
+                    el.style.transform = `rotate(${rotation + 720}deg) scale(0.1)`;
+                    setTimeout(() => el.remove(), 800);
+                }, 3500);
             }
         }
 
-        // ==========================================================
-        // 6. تأثير النقر المزدوج (وميض رومانسي)
-        // ==========================================================
-        document.addEventListener('dblclick', function() {
-            const card = document.querySelector('.card');
-            card.style.boxShadow = '0 0 80px rgba(255,107,138,0.15), 0 0 200px rgba(255,107,138,0.05)';
-            setTimeout(() => {
-                card.style.boxShadow = '';
-            }, 1000);
-        });
-
-        // ==========================================================
-        // 7. رسالة سرية في Console (لمسة مبرمج)
-        // ==========================================================
-        console.log('%c🌹 هذه الهدية من قلب مراد إلى أسيل 🌹', 'font-size:20px; color:#ff6b8a; font-weight:bold;');
-        console.log('%c💕 بداية حب تكتب بأجمل كود 💕', 'font-size:14px; color:#ffb6c1;');
-
-        // ==========================================================
-        // 8. تحديث العداد كل دقيقة
-        // ==========================================================
-        setInterval(updateDays, 60000);
-
-        // ==========================================================
-        // 9. تأثير إضافي: تغيير الأيقونات عند الضغط
-        // ==========================================================
-        document.querySelectorAll('.icon-item').forEach((el, index) => {
-            el.addEventListener('click', function() {
-                const emojis = ['💕', '🌹', '✨', '❤️', '🌸', '💖', '🌙', '⭐'];
-                this.textContent = emojis[Math.floor(Math.random() * emojis.length)];
-                this.style.transform = 'scale(1.3)';
-                setTimeout(() => {
-                    this.style.transform = '';
-                }, 300);
+        giftBtns.forEach((btn, index) => {
+            btn.addEventListener('click', function() {
+                showGift(index);
             });
         });
+
+        // ==========================================================
+        // 5. تأثير النقر المزدوج
+        // ==========================================================
+        document.addEventListener('dblclick', function() {
+            const card = document.getElementById('mainCard');
+            card.style.boxShadow = '0 0 120px rgba(255,215,0,0.15), 0 0 300px rgba(255,215,0,0.05)';
+            card.style.borderColor = 'rgba(255,215,0,0.12)';
+            const allEmojis = ['💎', '✨', '🌟', '💫', '⭐', '🌹', '❤️', '💕', '💖'];
+            launchGiftMagic(allEmojis);
+            setTimeout(() => {
+                card.style.boxShadow = '';
+                card.style.borderColor = '';
+            }, 2500);
+        });
+
+        // ==========================================================
+        // 6. رسائل سرية
+        // ==========================================================
+        console.log('%c💎 هدية خيالية من مراد إلى أسيل 💎', 'font-size:24px; color:#ffd700; font-weight:bold; text-shadow: 0 0 30px rgba(255,215,0,0.3);');
+        console.log('%c✨ 8 هدايا رومانسية تنتظركِ ✨', 'font-size:18px; color:#ffb6c1;');
+        console.log('%c🌟 كل يوم معكِ هو قصة جديدة 🌟', 'font-size:16px; color:#ffd700;');
+
+        // ==========================================================
+        // 7. تحديث تلقائي
+        // ==========================================================
+        setInterval(updateLoveMessage, 60000);
+
+        // ==========================================================
+        // 8. تفاعل الأيقونات
+        // ==========================================================
+        document.querySelectorAll('.icon-item').forEach((el) => {
+            const emojisList = ['💕', '🌹', '✨', '❤️', '🌸', '💖', '🌙', '⭐', '💎', '🌺', '💫', '🌟'];
+            el.addEventListener('click', function() {
+                const newEmoji = emojisList[Math.floor(Math.random() * emojisList.length)];
+                this.textContent = newEmoji;
+                this.style.transform = 'scale(1.5) rotate(25deg)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 500);
+            });
+        });
+
+        // ==========================================================
+        // 9. تغيير تلقائي للأيقونات
+        // ==========================================================
+        setInterval(() => {
+            const icons = document.querySelectorAll('.icon-item');
+            const emojisList = ['💕', '🌹', '✨', '❤️', '🌸', '💖', '🌙', '⭐', '💎', '🌺', '💫', '🌟'];
+            icons.forEach((el, index) => {
+                setTimeout(() => {
+                    const newEmoji = emojisList[Math.floor(Math.random() * emojisList.length)];
+                    el.textContent = newEmoji;
+                    el.style.transform = 'scale(1.1) rotate(5deg)';
+                    setTimeout(() => {
+                        el.style.transform = '';
+                    }, 300);
+                }, index * 100);
+            });
+        }, 25000);
     </script>
 
 </body>
