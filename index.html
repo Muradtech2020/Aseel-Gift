@@ -915,7 +915,7 @@
             <!-- زر الموسيقى -->
             <button class="gift-btn song-btn" id="musicToggleBtn">
                 <span class="gift-icon">🎵</span>
-                <span class="gift-label">♫ الفاتنة - ماجد المهندس ♫</span>
+                <span class="gift-label">♫  - مغرورة  ♫</span>
             </button>
             
             <button class="gift-btn" data-gift="0">
@@ -990,7 +990,7 @@
                 audio.play().then(() => {
                     isPlaying = true;
                     musicBtn.classList.add('playing');
-                    musicStatus.textContent = '🎵 ♫ الفاتنة - ماجد المهندس ♫ 🎵';
+                    musicStatus.textContent = '🎵 ♫  - مغرورة  ♫ 🎵';
                     musicStatus.style.color = 'rgba(255,215,0,0.4)';
                 }).catch(e => {
                     console.log('⚠️ يرجى النقر على الصفحة أولاً');
@@ -999,7 +999,7 @@
                 audio.pause();
                 isPlaying = false;
                 musicBtn.classList.remove('playing');
-                musicStatus.textContent = '⏸ ♫ الفاتنة - ماجد المهندس ♫ ⏸';
+                musicStatus.textContent = '⏸ ♫  - مغرورة  ♫ ⏸';
                 musicStatus.style.color = 'rgba(255,215,0,0.1)';
             }
         }
@@ -1012,7 +1012,7 @@
             audio.play().then(() => {
                 isPlaying = true;
                 musicBtn.classList.add('playing');
-                musicStatus.textContent = '🎵 ♫ الفاتنة - ماجد المهندس ♫ 🎵';
+                musicStatus.textContent = '🎵 ♫  - مغرورة  ♫ 🎵';
                 musicStatus.style.color = 'rgba(255,215,0,0.4)';
             }).catch(e => {
                 console.log('⏳ ننتظر تفاعل المستخدم لتشغيل الموسيقى');
@@ -1021,7 +1021,7 @@
                         audio.play().then(() => {
                             isPlaying = true;
                             musicBtn.classList.add('playing');
-                            musicStatus.textContent = '🎵 ♫ الفاتنة - ماجد المهندس ♫ 🎵';
+                            musicStatus.textContent = '🎵 ♫  - مغرورة  ♫ 🎵';
                             musicStatus.style.color = 'rgba(255,215,0,0.4)';
                         }).catch(err => console.log('❌ خطأ:', err));
                     }
